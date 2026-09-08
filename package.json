@@ -1,6 +1,6 @@
 {
   "name": "ci-cd-eks-example",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ejemplo de pipeline CI/CD",
   "main": "index.js",
   "scripts": {
